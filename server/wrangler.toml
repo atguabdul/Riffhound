@@ -1,0 +1,8 @@
+name = "sqa-auth"
+main = "worker.js"
+compatibility_date = "2025-06-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sqa-auth"
+database_id = "PUT-YOUR-DATABASE-ID-HERE"

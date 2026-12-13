@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+*.spec
+.DS_Store
+Thumbs.db
+.env
+.spotify_config.json
+.spotify_token.json
+config.json
+not_found.txt
+.deps_ok
+
+riffhound_error.log
